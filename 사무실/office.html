@@ -461,7 +461,7 @@ function drawFloor(){
     if (stOf(s.id).status !== "일하는 중") continue;
     const [x,y] = seatXY(s), ty2 = y + 58;
     const mx = (lx + x) / 2, my = (ly + 40 + y) / 2 - 10;
-    flows.push(`<path class="flow" d="M${lx} ${ly+30} Q${mx} ${my} ${x} ${y-34}" fill="none" stroke="#E85540" stroke-opacity=".95" stroke-width="5"/>`);
+    flows.push(`<path class="flow" d="M${lx} ${ly+30} Q${mx} ${my} ${x} ${y-34}" fill="none" stroke="#F2A65A" stroke-opacity=".75" stroke-width="2"/>`);
   }
   $("#lamps").innerHTML = lamps.join(""); $("#desks").innerHTML = desks.join(""); $("#objs").innerHTML = objs.join(""); $("#flows").innerHTML = flows.join("");
   drawPeople();
